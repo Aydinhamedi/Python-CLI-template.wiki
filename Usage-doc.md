@@ -1,5 +1,8 @@
 # Usage doc
 
+> [!NOTE]
+> Highlights information that users should take into account, even when skimming.
+
 ## 1. Configuring `CLI.cmd`
 
 Start by setting up the configuration to suit your needs. You can do this by modifying the following lines:
