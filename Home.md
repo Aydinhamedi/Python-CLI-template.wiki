@@ -1,4 +1,4 @@
-# Usage
+# Usage doc
 
 >  **Warning**\
 >  Please note that this code uses my print_color\
